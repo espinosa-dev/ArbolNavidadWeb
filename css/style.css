@@ -1,0 +1,12 @@
+* {
+    --color-principal: #00aaff;
+    --color-secundario: #ff0000;
+    --title-size: 2rem;
+    --text-size: 1rem;
+
+
+}
+
+nav>ul>li {
+    display: inline-block;
+}
